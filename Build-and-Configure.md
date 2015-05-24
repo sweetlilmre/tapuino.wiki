@@ -1,4 +1,4 @@
-To build the Tapuino firmware you will need a recent version of the Arduino IDE: http://www.arduino.cc/en/Main/Software
+To build the Tapuino firmware you will need a recent version of the Arduino IDE (1.6.4 as of this): http://www.arduino.cc/en/Main/Software
 
 Install the IDE and then clone or download a zip of the firmware (I suggest using a clone so you can pull at any time to update).
 

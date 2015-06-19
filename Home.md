@@ -5,7 +5,10 @@ The $20 C64 Tape Emulator
 ![](https://github.com/sweetlilmre/tapuino/wiki/Tapuino-1.7.jpg)
 
 Details can be found on my blog: http://www.sweetlilmre.com
-The FAQ and other docs can be found on the wiki: https://github.com/sweetlilmre/tapuino/wiki
+
+[Build and Configure](https://github.com/sweetlilmre/tapuino/wiki/Build-and-Configure)
+
+[FAQ](https://github.com/sweetlilmre/tapuino/wiki/FAQ)
 
 Portions of this code are copyright by their respective owners:
 
@@ -14,6 +17,3 @@ I2C code: Peter Fleury <pfleury@gmx.ch>  http://jump.to/fleury
 LCD code: conversion of the Arduino code apparently by DFRobot? (converted to C by me)
 
 
-[Build and Configure](https://github.com/sweetlilmre/tapuino/wiki/Build-and-Configure)
-
-[FAQ](https://github.com/sweetlilmre/tapuino/wiki/FAQ)

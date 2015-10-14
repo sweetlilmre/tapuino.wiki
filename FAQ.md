@@ -1,6 +1,6 @@
 * [Is is safe to connect the Tapuino to the C64 and USB at the same time?](#powering-the-tapuino-from-usb-and-the-c64-at-the-same-time)
 * [Tapuino display stays on 0 percent / little 'm' displayed when loading](#motor-sense-issues)
-* [Recording from a Datasette to the Tapuino "Archive mode"](#motor-sense-issues)
+* [Recording from a Datasette to the Tapuino "Archive mode"](#recording-from-datasette)
 
 # Powering the Tapuino from USB and the C64 at the same time
 

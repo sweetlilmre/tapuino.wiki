@@ -14,4 +14,4 @@ The Tapuino uses the MOTOR line from the C64 to determine if the tape is running
 
 # Recording from Datasette
 
-When recording from a Datasette to the Tapuino in order to archive a real tape, be sure to set the Invert setting in the options menu to "1". This will invert the signal in software, in order to correctly recognize the pulses sent from the Datasette. To record effectively it is **essential** that you use as fast an SD Card as possible. 
+When recording from a Datasette to the Tapuino in order to archive a real tape, be sure to set the Invert setting in the options menu to "1". This will invert the signal in software which will then correctly recognize the pulses sent from the Datasette. To record effectively it is **essential** that you use as fast an SD Card as possible. 

@@ -1,6 +1,6 @@
 * [Is is safe to connect the Tapuino to the C64 and USB at the same time?](#powering-the-tapuino-from-usb-and-the-c64-at-the-same-time)
 * [Tapuino display stays on 0 percent / little 'm' displayed when loading](#motor-sense-issues)
-* [Recording from a Datasette to the Tapuino "Archive mode"](#recording-from-datasette)
+* [Recording from a Datasette to the Tapuino "Archive mode"](#recording)
 
 # Powering the Tapuino from USB and the C64 at the same time
 
@@ -12,6 +12,25 @@ The Tapuino uses the MOTOR line from the C64 to determine if the tape is running
 *  The MOTOR line is HIGH from the C64 to the Opto coupler and LOW from the Opto coupler to the Nano.
 *  The datasette edge connector is firmly attached to the C64 and pushed completely in
 
-# Recording from Datasette
+# Recording
 
 When recording from a Datasette to the Tapuino in order to archive a real tape, be sure to set the Invert setting in the options menu to "1". This will invert the signal in software which will then correctly recognize the pulses sent from the Datasette. To record effectively it is **essential** that you use as fast an SD Card as possible. 
+
+**Datassette to Tapuino**
+* Tapuino option invert = 1
+* Tapuino record (auto or manual)
+* Datassette play
+* At the end of the program must be stopped manually Tapuino
+
+**Tapuino to Datassette**
+* Tapuino option invert = 1
+* Datassette record
+* Tapuino play
+* At the end of the program the Datasette must be stopped manually 
+- N.B.: Commodore is only turned on (no play or record)
+
+**Commodore to Tapuino**
+* Tapuino option invert = 0
+* Commodore save
+* Tapuino record
+* N.B.: At the end of the program the recording on the microSD stop automatically

@@ -20,14 +20,14 @@ When recording from a Datasette to the Tapuino in order to archive a real tape, 
 * Tapuino option invert = 1
 * Tapuino record (auto or manual)
 * Datassette play
-* At the end of the program must be stopped manually Tapuino
+* At the end of the program the Tapuino must be stopped manually
 
 **Tapuino to Datassette**
 * Tapuino option invert = 1
 * Datassette record
 * Tapuino play
 * At the end of the program the Datasette must be stopped manually 
-- N.B.: Commodore is only turned on (no play or record)
+* N.B.: Commodore is only turned on (no play or record)
 
 **Commodore to Tapuino**
 * Tapuino option invert = 0

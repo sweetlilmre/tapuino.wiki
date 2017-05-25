@@ -72,3 +72,5 @@ Additionally, you will need to configure the I2C address of the display, this
 can be achieved by changing the value of the **LCD_I2C_ADDR** define:
 
 `// #define LCD_I2C_ADDR 0x27 // I2C address for the LCD`
+
+Change **0x27** to whatever the address of your display is (it could be something different, you will have to consult the datasheet that comes with your display)
